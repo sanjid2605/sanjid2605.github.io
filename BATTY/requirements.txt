@@ -1,0 +1,6 @@
+pyttsx3
+sounddevice
+numpy
+faster-whisper
+pyautogui
+Pillow
